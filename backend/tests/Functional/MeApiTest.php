@@ -30,11 +30,11 @@ final class MeApiTest extends ApiTestCase
             [],
             [],
             $this->authHeaders($token),
-            json_encode(['pseudo' => 'Milane', 'bio' => 'Bio de test'], JSON_THROW_ON_ERROR),
+            json_encode(['pseudo' => 'Lecteur', 'bio' => 'Bio de test'], JSON_THROW_ON_ERROR),
         );
         self::assertResponseIsSuccessful();
         $updated = json_decode($client->getResponse()->getContent() ?: '', true);
-        self::assertSame('Milane', $updated['pseudo'] ?? null);
+        self::assertSame('Lecteur', $updated['pseudo'] ?? null);
         self::assertSame('Bio de test', $updated['bio'] ?? null);
     }
 }
