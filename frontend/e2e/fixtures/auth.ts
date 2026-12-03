@@ -11,8 +11,8 @@ export async function mockAuthenticatedSession(page: Page): Promise<void> {
       contentType: 'application/json',
       body: JSON.stringify({
         id: 10,
-        pseudo: 'Milane',
-        email: 'milane@example.test',
+        pseudo: 'Lecteur',
+        email: 'lecteur@example.test',
         photo: null,
         bio: 'Lectrice passionnee',
         dateCreation: '2026-01-01T00:00:00+00:00',
