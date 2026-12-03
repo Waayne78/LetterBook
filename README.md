@@ -5,7 +5,6 @@
 **Le réseau social des lectrices et des lecteurs.**
 Suivez vos lectures, notez vos livres et découvrez ce que lit la communauté.
 
-[![LetterBook CI](https://github.com/Waayne78/LetterBook/actions/workflows/ci.yml/badge.svg)](https://github.com/Waayne78/LetterBook/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony_7-000000?style=flat-square&logo=symfony&logoColor=white)
