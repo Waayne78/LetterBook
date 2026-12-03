@@ -1,8 +1,32 @@
-# LetterBook
+<div align="center">
+
+# 📚 LetterBook
+
+**Le réseau social des lectrices et des lecteurs.**
+Suivez vos lectures, notez vos livres et découvrez ce que lit la communauté.
 
 [![LetterBook CI](https://github.com/Waayne78/LetterBook/actions/workflows/ci.yml/badge.svg)](https://github.com/Waayne78/LetterBook/actions/workflows/ci.yml)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony_7-000000?style=flat-square&logo=symfony&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-Application web communautaire pour lecteurs : bibliothèque personnelle, avis, fil d’actualité et administration.
+<img src="docs/screenshots-maquettes/5.3-bibliotheque.png" width="49%" alt="Bibliothèque personnelle"/>
+<img src="docs/screenshots-maquettes/5.2-inscription.png" width="49%" alt="Création de compte"/>
+
+</div>
+
+## ✨ Fonctionnalités
+
+- **Bibliothèque personnelle** : livres à lire, en cours ou terminés, avec suivi de progression
+- **Recherche de livres** par titre, auteur ou ISBN, enrichie par Google Books
+- **Avis et notes** sur 5, commentaires et likes
+- **Fil d'actualité** de la communauté, consultable même sans compte
+- **Notifications** et paramètres de profil
+- **Espace d'administration** : modération des avis et des signalements
+- **Sécurité** : authentification JWT, protection CSRF, limitation de débit, consentement RGPD
+
 
 ## Architecture
 
